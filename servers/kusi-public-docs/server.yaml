@@ -1,0 +1,18 @@
+name: kusi-public-docs
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: travel
+  tags:
+    - travel
+    - peru
+    - documentation
+    - remote
+about:
+  title: Kusi Travel — Peru Guides
+  description: Read-only Peru travel guides (Machu Picchu tickets, Cusco, Inca Trail) and Kusi public docs.
+  icon: https://kusi.travel/favicon-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://kusi.travel/mcp
